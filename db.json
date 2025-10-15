@@ -1,0 +1,89 @@
+{
+  "players": {
+    "1": {
+      "lastName": "Traore ",
+      "firstName": "Husseni",
+      "birthDate": "2006-07-31",
+      "gender": "M",
+      "ranking": 2
+    },
+    "2": {
+      "lastName": "Lamin",
+      "firstName": "Toure",
+      "birthDate": "2005-12-31",
+      "gender": "M",
+      "ranking": 1
+    }
+  },
+  "tournaments": {
+    "1": {
+      "name": "Chess 1",
+      "location": "Rosier",
+      "dates": ["2025-10-15"],
+      "roundsCount": 4,
+      "rounds": [],
+      "players": [],
+      "timeControl": "blitz",
+      "description": ""
+    },
+    "2": {
+      "name": "Chess #2",
+      "location": "Rosier 4",
+      "dates": ["2025-11-01"],
+      "roundsCount": 4,
+      "rounds": [],
+      "players": [],
+      "timeControl": "blitz",
+      "description": ""
+    },
+    "3": {
+      "name": "1",
+      "location": "bassam",
+      "dates": ["2025-10-10"],
+      "roundsCount": 4,
+      "rounds": [
+        {
+          "name": "Round 1",
+          "startDateTime": "2025-10-15 00:20",
+          "endDateTime": null,
+          "matches": []
+        }
+      ],
+      "players": [
+        {
+          "lastName": "Traore ",
+          "firstName": "Husseni",
+          "birthDate": "2006-07-31",
+          "gender": "M",
+          "ranking": 2
+        },
+        {
+          "lastName": "Lamin",
+          "firstName": "Toure",
+          "birthDate": "2005-12-31",
+          "gender": "M",
+          "ranking": 1
+        }
+      ],
+      "timeControl": "blitz",
+      "description": "Venez et remportez des prix "
+    },
+    "4": {
+      "name": "chest01",
+      "location": "abidjan",
+      "dates": ["2025-10-11"],
+      "roundsCount": 4,
+      "rounds": [
+        {
+          "name": "Round 1",
+          "startDateTime": "2025-10-15 00:32",
+          "endDateTime": null,
+          "matches": []
+        }
+      ],
+      "players": [],
+      "timeControl": "blitz",
+      "description": ""
+    }
+  }
+}
