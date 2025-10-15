@@ -146,4 +146,3 @@ Votre choix :
 
 ---
 
-**N’hésite pas à lire le code source pour comprendre la structure et à l’adapter à tes besoins !**
